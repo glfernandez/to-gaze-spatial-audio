@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "as_of": "2026-12-01",
+  "project_id": "MEDIA-THEATRE-SOUND-MANAGEMENT",
+  "packet_status": "published_planning_baseline",
+  "other_developer_adoption": "pending",
+  "integration_owner": "pending_nomination",
+  "automatic_dispatch": false,
+  "maximum_active_packets_per_owner": 1,
+  "phase_exit_claimed": false,
+  "private_content": "excluded",
+  "tasks": [
+    {"id":"A-REPAIR-01","owner":"A","roadmap":["R3","T9-T15","T26"],"state":"ready_for_owner_adoption","depends_on":[],"deliverables":["root_cause_audit","principle_register","validator_and_synthetic_object_tests","staged_repair_plan"],"stop":"repair_package_review"},
+    {"id":"B-GEN-01","owner":"B","roadmap":["R4","T16","T22","T27"],"state":"ready","depends_on":[],"deliverables":["verified_runtime_compatibility_and_resource_report"],"stop":"feasible_route_or_exact_blocker"},
+    {"id":"B-GEN-02","owner":"B","roadmap":["R4","T23","T26","T27"],"state":"planned","depends_on":["B-GEN-01","A_schema_proposal"],"deliverables":["provider_capability_and_field_mapping"],"stop":"interface_review"},
+    {"id":"B-GEN-03","owner":"B","roadmap":["R4","T22"],"state":"blocked","depends_on":["B-GEN-01","compatible_runtime_within_existing_authorization"],"deliverables":["two_generic_test_wavs","provenance_and_measurement_receipt"],"stop":"technical_and_listening_review"},
+    {"id":"B-GEN-04","owner":"B","roadmap":["R4","T23"],"state":"blocked","depends_on":["B-GEN-02","B-GEN-03","reviewed_whole_play_framework","valid_first_scene_briefs","small_take_set_selection"],"deliverables":["one_selected_briefs_take_set_and_receipt"],"stop":"designer_scene_context_review"},
+    {"id":"B-GEN-05","owner":"B","roadmap":["R4","T23","R6","T26"],"state":"planned","depends_on":["B-GEN-04","recorded_audition_decision"],"deliverables":["one_revision","versioned_asset_handoff"],"stop":"asset_review_and_later_rehearsal_scope"}
+  ],
+  "external_dependencies": ["A_schema_proposal","compatible_runtime_within_existing_authorization","reviewed_whole_play_framework","valid_first_scene_briefs","small_take_set_selection","recorded_audition_decision"],
+  "prohibited_by_this_packet": ["new_model_downloads","music_retries","private_content_publication","unreviewed_remote_code","automatic_scene_generation","product_implementation","live_show_changes"],
+  "approval_states": ["proposed","evidence_ready","technically_valid","listened","artist_approved","cue_approved","revise","blocked","stale"]
+}
