@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "as_of": "2026-12-02",
   "project_id": "MEDIA-THEATRE-SOUND-MANAGEMENT",
   "packet_status": "published_planning_baseline",
@@ -45,7 +45,7 @@
         "verified_runtime_compatibility_and_resource_report"
       ],
       "stop": "feasible_route_or_exact_blocker",
-      "outcome": "runtime_proved_for_one_bounded_text_to_audio_job",
+      "outcome": "runtime_proved_for_two_bounded_text_to_audio_jobs",
       "evidence": "B-GEN-01-runtime-report-v1.md",
       "checks": [
         "source_weights_official_hash_match",
@@ -54,7 +54,7 @@
         "conservative_disk_accounting",
         "no_inference_or_download"
       ],
-      "next_dependency": "second_generic_test_requires_normal_OS_memory_pressure"
+      "next_dependency": "artistic_scope_and_agreed_brief_contract_for_later_scene_generation"
     },
     {
       "id": "B-GEN-02",
@@ -83,7 +83,7 @@
         "R4",
         "T22"
       ],
-      "state": "blocked",
+      "state": "evidence_ready",
       "depends_on": [
         "B-GEN-01",
         "compatible_runtime_within_existing_authorization"
@@ -93,7 +93,7 @@
         "provenance_and_measurement_receipt"
       ],
       "stop": "technical_and_listening_review",
-      "outcome": "one_of_two_generic_takes_technically_verified",
+      "outcome": "two_of_two_generic_takes_technically_verified",
       "completed_test": {
         "job": "room",
         "seconds": 9,
@@ -108,9 +108,42 @@
         "listened": false,
         "artist_approved": false
       },
-      "remaining_test": "door",
-      "blocker": "macOS pressure level 2 at follow-up to failed preflight; no second model process launched",
-      "smallest_next_step": "Normal OS pressure (level 1) and all original guards before a single pending door test; no retry after this stop"
+      "remaining_test": null,
+      "blocker": null,
+      "smallest_next_step": "No further generic rendering; finish agreed brief mapping and await reviewed creative briefs. Listening deferred to later artistic assessment.",
+      "prior_blocker": "Prior elevated OS memory pressure resolved before the door test; original stop preserved in history",
+      "completed_tests": [
+        {
+          "job": "room",
+          "seconds": 9.0,
+          "seed": 2026120201,
+          "steps": 8,
+          "sample_rate_hz": 44100,
+          "format": "stereo_PCM16",
+          "peak_dbfs": -31.92743685167288,
+          "sha256": "9c723c705a66714c392740b994159ab6c71504a8580f4a404e8e84afcd8f7b3d",
+          "CLI_call_wall_seconds": 3.6171675408259034,
+          "pre_pcm_out_of_range_samples": 0,
+          "listened": false,
+          "artist_approved": false
+        },
+        {
+          "job": "door",
+          "seconds": 3.0,
+          "seed": 2026120202,
+          "steps": 8,
+          "sample_rate_hz": 44100,
+          "format": "stereo_PCM16",
+          "peak_dbfs": -0.9927195538047745,
+          "sha256": "0f95f9856aa0d9b6d087dde0cfd8e71d35b255f26cde62a1a6f678cea4190bad",
+          "CLI_call_wall_seconds": 1.3848630408756435,
+          "pre_pcm_out_of_range_samples": 0,
+          "listened": false,
+          "artist_approved": false
+        }
+      ],
+      "memory_optimization": "MLX/Metal, fp16 DiT/text, stable fp32 decoder, phase model release/cache clear, single short job/process, CFG 1; original resource limits unchanged",
+      "combined_new_disk_gib": 7.774284362792969
     },
     {
       "id": "B-GEN-04",

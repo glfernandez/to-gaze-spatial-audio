@@ -1,6 +1,6 @@
 # Audio generation work map and developer coordination
 
-Version 1.2 · Updated 2026-12-02 · Evidence snapshot 2026-12-02 · Documentation and bounded research planning.
+Version 1.3 · Updated 2026-12-02 · Evidence snapshot 2026-12-02 · Documentation and bounded research planning.
 
 The programme destination is human-led, source-grounded theatrical sound design: script and direction → whole-play sonic framework → scene/beat design → concrete sound briefs → alternative audio takes → human audition and refinement → approved assets → rehearsal → dependable offline performance.
 
@@ -37,13 +37,15 @@ Keep the two specialties. Use one nominated integrator to reconcile their receip
 
 ## Current evidence and the next checkpoint
 
-Existing generic rain, tick and chime prototypes were procedural. The founder subsequently authorized exactly three pinned official MLX files, all now downloaded and hash-verified. Stable Audio Small SFX produced its first generic non-production test: 9 seconds of requested enclosed-room ambience, 44.1 kHz stereo PCM16, seed 2026120201, eight pingpong steps and CFG 1.0. The official CLI call took 3.62 seconds; outer process supervision took 5.46 seconds. No pre-PCM sample exceeded full scale; the written peak was -31.93 dBFS. The quiet level is preserved without normalization. Listening and artistic suitability remain pending.
+Existing generic rain, tick and chime prototypes were procedural. After the founder authorized exactly three pinned official MLX files, all were downloaded and hash-verified. Stable Audio Small SFX has now completed both generic non-production engine tests: a requested 9-second enclosed-room ambience and a 3-second ordinary door effect, both 44.1 kHz stereo PCM16. Each used eight pingpong steps and CFG 1.0. Pre-PCM audio was finite with no out-of-range samples, and both local review copies match their originals by SHA-256. This proves execution and measured format/levels, not semantic or artistic accuracy. Listening is deferred to the later artistic review.
 
-The MLX allocator stage peak was 1.67 GiB; host RSS plus that peak was conservatively 2.69 GiB (shared memory may be counted twice). The isolated workspace plus new local review copies used about 7.77 GiB, below the 8 GiB cap. Before the second, door-effect test, resource preflight failed; follow-up macOS pressure readings were level 2 despite disk remaining within limits. No second model process was launched and further inference stopped. Resume that one pending test only when OS pressure is normal and all original guards pass. No claim is made that the room test caused system-wide pressure. No additional weights, encoder or adapters were authorized or downloaded.
+The door test originally stopped before model launch when a resource preflight failed, with follow-up macOS pressure readings at level 2. A later diagnosis found pressure normal at level 1. Only the pending door test was then run, successfully, with the same guards. No out-of-memory exception was observed and no claim is made about what caused the earlier system-wide warning. Guard diagnostics now name the failed condition and include review-folder copies in the combined disk count. No threshold was weakened and no user application was closed.
+
+The runtime already uses Apple MLX/Metal, fp16 DiT/text, the required fp32 decoder, model release/cache clearing between stages, one short job per process, and CFG 1.0 to avoid a doubled conditional/unconditional batch. The largest conservative sum of host RSS high-water and MLX allocator stage peak was about 2.99 GiB; this may double-count shared memory and is not a complete physical-footprint trace. Both successful runs stayed at normal pressure in sampled supervision. Entire workspace plus new review copies used about 7.77 GiB against the 8 GiB cap; minimum free disk and the 12 GiB runtime target remained satisfied for these tests. No extra weights, encoder, adapters or dependencies were downloaded.
 
 A-REPAIR-01 was explicitly dispatched to the existing research developer at the founder's request. Its adoption and delivery remain unconfirmed here. Whole-play reconciliation previously failed and its dependent scene draft remains invalid. The four repair artifacts are still prerequisites for scene design. B prepared a code-backed capability draft, but final mapping awaits A's schema and interface review. A separate music pilot remains parked.
 
-The shared checkpoint is the reviewed repair package, agreed interface, completed generic engine proof and actual audition. Private artistic text stays local. The generic WAV and full measured manifest were copied and hash-verified in the designated local review folder; no audio was uploaded by this documentation update. See the task board for the partial result and exact next dependency.
+The generic engine proof is technically complete. The next shared checkpoint is the reviewed repair package and agreed interface; artistic audition is required later for sound selection. Private artistic text stays local. Both generic WAVs and the updated measured manifest were copied and hash-verified in the designated local review folder; no audio was uploaded by this documentation update. See the task board for the two technical results and exact next dependency.
 
 ## Bounded coordination rules
 
@@ -59,4 +61,4 @@ The shared checkpoint is the reviewed repair package, agreed interface, complete
 
 The master work sequence, owner boundaries and acceptance criteria are ready. Detailed implementation contracts still need deriving and testing: A's source/evidence and brief validator; B's provider mapping and offline generation receipt; then their shared integration contract. No working end-to-end pipeline is claimed. Product implementation remains behind G0.
 
-This update records the explicitly authorized three-file download and one offline generic test. The second test stopped at its resource gate. No product implementation, installation, production scene generation or live-show change was performed.
+This update records the explicitly authorized three-file download and two successful offline generic tests; the earlier pressure stop remains in history. No product implementation, installation, production scene generation or live-show change was performed.
