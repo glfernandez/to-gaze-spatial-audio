@@ -1,6 +1,6 @@
 # Audio generation work map and developer coordination
 
-Version 1.3 · Updated 2026-12-02 · Evidence snapshot 2026-12-02 · Documentation and bounded research planning.
+Version 1.4 · Updated 2026-12-02 · Evidence snapshot 2026-12-02 · Documentation and bounded research planning.
 
 The programme destination is human-led, source-grounded theatrical sound design: script and direction → whole-play sonic framework → scene/beat design → concrete sound briefs → alternative audio takes → human audition and refinement → approved assets → rehearsal → dependable offline performance.
 
@@ -43,9 +43,11 @@ The door test originally stopped before model launch when a resource preflight f
 
 The runtime already uses Apple MLX/Metal, fp16 DiT/text, the required fp32 decoder, model release/cache clearing between stages, one short job per process, and CFG 1.0 to avoid a doubled conditional/unconditional batch. The largest conservative sum of host RSS high-water and MLX allocator stage peak was about 2.99 GiB; this may double-count shared memory and is not a complete physical-footprint trace. Both successful runs stayed at normal pressure in sampled supervision. Entire workspace plus new review copies used about 7.77 GiB against the 8 GiB cap; minimum free disk and the 12 GiB runtime target remained satisfied for these tests. No extra weights, encoder, adapters or dependencies were downloaded.
 
-A-REPAIR-01 was explicitly dispatched to the existing research developer at the founder's request. Its adoption and delivery remain unconfirmed here. Whole-play reconciliation previously failed and its dependent scene draft remains invalid. The four repair artifacts are still prerequisites for scene design. B prepared a code-backed capability draft, but final mapping awaits A's schema and interface review. A separate music pilot remains parked.
+The research developer has delivered A-CONTRACT-02: separate creative/technical direction, novelty classes, sound-type/feasibility records and tagged principle selection. B independently verified seven packet hashes and reran all 66 tests successfully. The latest owner update reports local script extraction underway; no accepted whole-play framework or scene brief is inferred from that progress. Original failed outputs remain invalid. A separate music pilot remains parked.
 
-The generic engine proof is technically complete. The next shared checkpoint is the reviewed repair package and agreed interface; artistic audition is required later for sound selection. Private artistic text stays local. Both generic WAVs and the updated measured manifest were copied and hash-verified in the designated local review folder; no audio was uploaded by this documentation update. See the task board for the two technical results and exact next dependency.
+B has mapped the actual A contract fields and added an experimental synthetic-only handoff check with 12 passing tests. Three targeted reproductions found gaps beyond the upstream suite: a 1.1 brief is rejected by the legacy schema check; direction-parent hashes are not enforced on briefs; and human review is only advisory in the framework gate. Findings were queued to A for a versioned correction. B's proposed parent/idea links and review gates are not yet an agreed contract. No production input, new audio, model download or product implementation was used for this interface work.
+
+The generic engine proof is technically complete; overall audio R&D remains open. We have not exhausted models, compared artistic quality, or established complete sound-class coverage. Next: reconcile the interface, derive reviewed concrete scene briefs, then evaluate a small scoped take set and editing route. Procedural synthesis, recorded/Foley assets and hybrid layering remain alternatives; model comparisons should address measured gaps. Artistic audition is required later for sound selection. Private artistic text stays local. Both generic WAVs and the updated measured manifest were copied and hash-verified in the designated local review folder; no audio was uploaded by this documentation update. See the task board for the two technical results and exact next dependency.
 
 ## Bounded coordination rules
 
