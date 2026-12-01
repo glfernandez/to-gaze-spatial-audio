@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "as_of": "2026-12-02",
   "project_id": "MEDIA-THEATRE-SOUND-MANAGEMENT",
   "packet_status": "published_planning_baseline",
@@ -26,7 +26,9 @@
         "validator_and_synthetic_object_tests",
         "staged_repair_plan"
       ],
-      "stop": "repair_package_review"
+      "stop": "repair_package_review",
+      "dispatch": "started",
+      "owner_adoption_or_delivery_confirmed": false
     },
     {
       "id": "B-GEN-01",
@@ -43,7 +45,7 @@
         "verified_runtime_compatibility_and_resource_report"
       ],
       "stop": "feasible_route_or_exact_blocker",
-      "outcome": "runtime_blocked",
+      "outcome": "runtime_proved_for_one_bounded_text_to_audio_job",
       "evidence": "B-GEN-01-runtime-report-v1.md",
       "checks": [
         "source_weights_official_hash_match",
@@ -52,7 +54,7 @@
         "conservative_disk_accounting",
         "no_inference_or_download"
       ],
-      "next_dependency": "three_verified_inference_npz_files_within_authorized_resource_scope"
+      "next_dependency": "second_generic_test_requires_normal_OS_memory_pressure"
     },
     {
       "id": "B-GEN-02",
@@ -71,7 +73,8 @@
       "deliverables": [
         "provider_capability_and_field_mapping"
       ],
-      "stop": "interface_review"
+      "stop": "interface_review",
+      "preparation": "18 static code controls and 21 proposed field mappings recorded locally; final A schema reconciliation pending"
     },
     {
       "id": "B-GEN-03",
@@ -89,7 +92,25 @@
         "two_generic_test_wavs",
         "provenance_and_measurement_receipt"
       ],
-      "stop": "technical_and_listening_review"
+      "stop": "technical_and_listening_review",
+      "outcome": "one_of_two_generic_takes_technically_verified",
+      "completed_test": {
+        "job": "room",
+        "seconds": 9,
+        "sample_rate_hz": 44100,
+        "format": "stereo_PCM16",
+        "seed": 2026120201,
+        "steps": 8,
+        "render_wall_seconds": 3.6171675408259034,
+        "peak_dbfs": -31.92743685167288,
+        "sha256": "9c723c705a66714c392740b994159ab6c71504a8580f4a404e8e84afcd8f7b3d",
+        "pre_pcm_out_of_range_samples": 0,
+        "listened": false,
+        "artist_approved": false
+      },
+      "remaining_test": "door",
+      "blocker": "macOS pressure level 2 at follow-up to failed preflight; no second model process launched",
+      "smallest_next_step": "Normal OS pressure (level 1) and all original guards before a single pending door test; no retry after this stop"
     },
     {
       "id": "B-GEN-04",
@@ -159,5 +180,14 @@
     "revise",
     "blocked",
     "stale"
+  ],
+  "other_developer_dispatch": "A-REPAIR-01 started by explicit founder request; adoption/delivery not inferred",
+  "authorized_exceptions": [
+    {
+      "scope": "Exactly three pinned MLX files, 1704727702 bytes",
+      "state": "downloaded_and_official_hash_verified",
+      "revision": "30cb2644da54bfa63275d1bc7f1fa67fc718680f",
+      "additional_model_downloads_authorized": false
+    }
   ]
 }
