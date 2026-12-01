@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "as_of": "2026-12-02",
   "project_id": "MEDIA-THEATRE-SOUND-MANAGEMENT",
   "packet_status": "published_planning_baseline",
@@ -191,6 +191,42 @@
         "versioned_asset_handoff"
       ],
       "stop": "asset_review_and_later_rehearsal_scope"
+    },
+    {
+      "id": "B-CAP-01",
+      "owner": "B",
+      "roadmap": [
+        "R4",
+        "T16",
+        "T23",
+        "T26"
+      ],
+      "state": "evidence_ready",
+      "deliverables": [
+        "KB_linked_capability_catalogue",
+        "designer_quality_protocol",
+        "gap_led_model_expansion_decisions"
+      ],
+      "stop": "capability_plan_review"
+    },
+    {
+      "id": "B-CAP-02",
+      "owner": "B",
+      "roadmap": [
+        "R4",
+        "T23",
+        "T26"
+      ],
+      "state": "planned",
+      "depends_on": [
+        "reviewed_whole_play_framework",
+        "valid_first_scene_briefs",
+        "A_CONTRACT_02_reconciliation"
+      ],
+      "deliverables": [
+        "per_brief_capability_route_and_gap_assessment"
+      ],
+      "stop": "bounded_candidate_job_scope"
     }
   ],
   "external_dependencies": [
@@ -232,5 +268,15 @@
   ],
   "overall_R4_complete": false,
   "model_pool_exhaustive": false,
-  "artistic_audio_quality_established": false
+  "artistic_audio_quality_established": false,
+  "capability_plan": {
+    "catalogue": "sound-capability-catalog-v1.json",
+    "quality_protocol": "candidate-quality-protocol-v1.json",
+    "model_expansion": "model-expansion-decisions-v1.json",
+    "state": "proposed_evidence_ready",
+    "sound_classes": 10,
+    "coverage_proven": false,
+    "high_quality_proven": false,
+    "new_render_or_model_scope_granted": false
+  }
 }

@@ -1,0 +1,547 @@
+{
+  "schema": "theatre-sound-capabilities/0.1-proposed",
+  "created_at_utc": "2026-12-01T17:00:29.236525+00:00",
+  "purpose": "Translate reviewed research intentions into inspectable audio capabilities and auditionable options, with explicit gaps",
+  "owner": "B audio-generation R&D; A owns creative derivation and source support; designer approves sound",
+  "classification_status": "B engineering/design proposal, not an exhaustive or validated textbook taxonomy",
+  "source_register": {
+    "version": "1.1",
+    "sha256": "a284ab21e9e9a6f7b29d3637672827045beed9779c40ea9787754db41541a557",
+    "original_source_verification": "not claimed by this packet"
+  },
+  "parent_contract": "A-CONTRACT-02 inspected; version/hash/review gaps remain queued for reconciliation",
+  "capabilities": [
+    {
+      "id": "ambience",
+      "label": "Environmental ambiences and room worlds",
+      "scope_examples": [
+        "interior room tone",
+        "outdoor weather and air",
+        "distant environmental activity"
+      ],
+      "candidate_routes": [
+        "generated_sfx",
+        "recorded",
+        "hybrid"
+      ],
+      "KB_questions": [
+        {
+          "id": "P-DR-01",
+          "question": "What job does this sound do for the audience here?",
+          "locator": "kb01_recovery_01_flint_facts.txt F01 / O01 Boltz, Technical Theatre Practicum 1.9 Sound, CC BY 4.0, live-verified",
+          "source_class": "fact",
+          "relay": false,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-02",
+          "question": "What spectral shape is this bed actually made of?",
+          "locator": "kb05 F2 / Olney OER",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-AU-07",
+          "question": "Which elements compete in the same band at the same moment?",
+          "locator": "kb03 F11 / Moore 2012; Howard and Angus 2017",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        }
+      ],
+      "acceptance_topics": [
+        "stable level without distracting foreground events",
+        "credible room or outdoor perspective",
+        "absence of unwanted music/voices when excluded",
+        "long-duration/seam behaviour if requested"
+      ],
+      "current_evidence": "Generic room asset technically rendered; realism and exclusions not auditioned",
+      "artistic_quality_accepted": false,
+      "production_coverage": "not_established",
+      "route_order_is": "design starting point, not measured ranking"
+    },
+    {
+      "id": "foley",
+      "label": "Objects, footsteps and tactile Foley",
+      "scope_examples": [
+        "doors and latches",
+        "cloth and handling",
+        "wood, metal and glass actions",
+        "footsteps and surfaces"
+      ],
+      "candidate_routes": [
+        "recorded",
+        "generated_sfx",
+        "hybrid"
+      ],
+      "KB_questions": [
+        {
+          "id": "P-SY-03",
+          "question": "Why does this sound like that instrument or object?",
+          "locator": "kb05 F3 / Olney OER",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-04",
+          "question": "Which part is tone, which part is noise, which part is transient?",
+          "locator": "kb05 F4 / Sonification Handbook chapter 9",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        }
+      ],
+      "acceptance_topics": [
+        "source/material and action recognisable",
+        "correct event count and order",
+        "useful attack and natural tail",
+        "perspective fits scene"
+      ],
+      "current_evidence": "One generic door asset technically rendered; source/action fidelity not auditioned",
+      "artistic_quality_accepted": false,
+      "production_coverage": "not_established",
+      "route_order_is": "design starting point, not measured ranking"
+    },
+    {
+      "id": "mechanical",
+      "label": "Machines, appliances and transport",
+      "scope_examples": [
+        "steady motor mechanisms",
+        "starts, stops and cycles",
+        "period-specific machinery"
+      ],
+      "candidate_routes": [
+        "recorded",
+        "generated_sfx",
+        "procedural",
+        "hybrid"
+      ],
+      "KB_questions": [
+        {
+          "id": "P-SY-04",
+          "question": "Which part is tone, which part is noise, which part is transient?",
+          "locator": "kb05 F4 / Sonification Handbook chapter 9",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-07",
+          "question": "Does this cue need variation at run time?",
+          "locator": "kb05 F7 / Farnell 2010; Misra 2009; Cook preview",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-12",
+          "question": "What does this route cost in memory and in control?",
+          "locator": "kb05 F12 / Cook preview",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        }
+      ],
+      "acceptance_topics": [
+        "mechanism and temporal cycle plausible",
+        "period/context authenticity where required",
+        "no unintended extra mechanisms",
+        "dialogue masking controlled"
+      ],
+      "current_evidence": "Not evaluated on this engine",
+      "artistic_quality_accepted": false,
+      "production_coverage": "not_established",
+      "route_order_is": "design starting point, not measured ranking"
+    },
+    {
+      "id": "impacts",
+      "label": "Impacts and discrete transients",
+      "scope_examples": [
+        "drops and knocks",
+        "breaks and collisions",
+        "short warning or punctuation events"
+      ],
+      "candidate_routes": [
+        "recorded",
+        "generated_sfx",
+        "procedural",
+        "hybrid"
+      ],
+      "KB_questions": [
+        {
+          "id": "P-SY-01",
+          "question": "What is the shape of this sound over time?",
+          "locator": "kb05_facts.txt F1 / Olney modular synthesis OER; Sonification Handbook chapter 9",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-03",
+          "question": "Why does this sound like that instrument or object?",
+          "locator": "kb05 F3 / Olney OER",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-04",
+          "question": "Which part is tone, which part is noise, which part is transient?",
+          "locator": "kb05 F4 / Sonification Handbook chapter 9",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        }
+      ],
+      "acceptance_topics": [
+        "attack and material identity",
+        "single event vs repetitions",
+        "transient integrity and tail",
+        "safe intended balance in scene"
+      ],
+      "current_evidence": "No representative quality evaluation",
+      "artistic_quality_accepted": false,
+      "production_coverage": "not_established",
+      "route_order_is": "design starting point, not measured ranking"
+    },
+    {
+      "id": "organic",
+      "label": "Animals, bodies and other organic sources",
+      "scope_examples": [
+        "animal movement and calls",
+        "breath and bodily movement",
+        "water and foliage interactions"
+      ],
+      "candidate_routes": [
+        "recorded",
+        "generated_sfx",
+        "hybrid"
+      ],
+      "KB_questions": [
+        {
+          "id": "P-SY-03",
+          "question": "Why does this sound like that instrument or object?",
+          "locator": "kb05 F3 / Olney OER",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-04",
+          "question": "Which part is tone, which part is noise, which part is transient?",
+          "locator": "kb05 F4 / Sonification Handbook chapter 9",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-DR-01",
+          "question": "What job does this sound do for the audience here?",
+          "locator": "kb01_recovery_01_flint_facts.txt F01 / O01 Boltz, Technical Theatre Practicum 1.9 Sound, CC BY 4.0, live-verified",
+          "source_class": "fact",
+          "relay": false,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        }
+      ],
+      "acceptance_topics": [
+        "source plausibility",
+        "undesired speech or synthetic artefacts",
+        "period and environment fit",
+        "performance sensitivity where relevant"
+      ],
+      "current_evidence": "No representative quality evaluation; no identity imitation capability proposed",
+      "artistic_quality_accepted": false,
+      "production_coverage": "not_established",
+      "route_order_is": "design starting point, not measured ranking"
+    },
+    {
+      "id": "tonal",
+      "label": "Drones, tones, pulses and spectral textures",
+      "scope_examples": [
+        "tonal or noisy beds",
+        "precise pitch or partial relationships",
+        "timed pulse patterns"
+      ],
+      "candidate_routes": [
+        "procedural",
+        "hybrid",
+        "generated_sfx"
+      ],
+      "KB_questions": [
+        {
+          "id": "P-SY-01",
+          "question": "What is the shape of this sound over time?",
+          "locator": "kb05_facts.txt F1 / Olney modular synthesis OER; Sonification Handbook chapter 9",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-02",
+          "question": "What spectral shape is this bed actually made of?",
+          "locator": "kb05 F2 / Olney OER",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-04",
+          "question": "Which part is tone, which part is noise, which part is transient?",
+          "locator": "kb05 F4 / Sonification Handbook chapter 9",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-06",
+          "question": "Is a stored waveform adequate here, or is a model needed?",
+          "locator": "kb05 F6 / Sonification Handbook chapter 9",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        }
+      ],
+      "acceptance_topics": [
+        "precise frequency and envelope only where technically specified",
+        "texture remains useful under dialogue",
+        "variation supports rather than distracts",
+        "loop stability"
+      ],
+      "current_evidence": "Simple procedural baselines exist; broad quality/scene coverage not established",
+      "artistic_quality_accepted": false,
+      "production_coverage": "not_established",
+      "route_order_is": "design starting point, not measured ranking"
+    },
+    {
+      "id": "subjective",
+      "label": "Subjective worlds, transitions and transformations",
+      "scope_examples": [
+        "memory or perception treatment",
+        "motif transformation",
+        "layered abstract transitions"
+      ],
+      "candidate_routes": [
+        "hybrid",
+        "edited",
+        "procedural",
+        "generated_sfx"
+      ],
+      "KB_questions": [
+        {
+          "id": "P-SY-08",
+          "question": "Which property of the motif changes, and which must survive?",
+          "locator": "kb05 F8 / CDP Sound Design Study Guide",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-11",
+          "question": "What does this object do at the level of the whole play?",
+          "locator": "kb05 F11 / Wheeler 2019",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-14",
+          "question": "Is this a technical constraint or an artistic choice?",
+          "locator": "kb05 DC1 to DC7",
+          "source_class": "designer_choice",
+          "relay": false,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        }
+      ],
+      "acceptance_topics": [
+        "intention preserved from reviewed direction",
+        "recognisable relationship to motif if required",
+        "transformation audible without unintended source change",
+        "technical treatment does not invent new narrative meaning"
+      ],
+      "current_evidence": "Not evaluated; emotional adjectives alone are insufficient prompts",
+      "artistic_quality_accepted": false,
+      "production_coverage": "not_established",
+      "route_order_is": "design starting point, not measured ranking"
+    },
+    {
+      "id": "music",
+      "label": "Underscoring, musical motifs and musical transitions",
+      "scope_examples": [
+        "instrumental motifs",
+        "period/instrument-specific material",
+        "underscoring with deliberate entrances and exits"
+      ],
+      "candidate_routes": [
+        "music_model",
+        "recorded",
+        "human_composition",
+        "hybrid"
+      ],
+      "KB_questions": [
+        {
+          "id": "P-DR-01",
+          "question": "What job does this sound do for the audience here?",
+          "locator": "kb01_recovery_01_flint_facts.txt F01 / O01 Boltz, Technical Theatre Practicum 1.9 Sound, CC BY 4.0, live-verified",
+          "source_class": "fact",
+          "relay": false,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-11",
+          "question": "What does this object do at the level of the whole play?",
+          "locator": "kb05 F11 / Wheeler 2019",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SY-14",
+          "question": "Is this a technical constraint or an artistic choice?",
+          "locator": "kb05 DC1 to DC7",
+          "source_class": "designer_choice",
+          "relay": false,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-AU-07",
+          "question": "Which elements compete in the same band at the same moment?",
+          "locator": "kb03 F11 / Moore 2012; Howard and Angus 2017",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        }
+      ],
+      "acceptance_topics": [
+        "instrumentation and musical grammar",
+        "motif identity and continuity",
+        "dialogue space and dramatic timing",
+        "vocal policy and ending/tail"
+      ],
+      "current_evidence": "Music runtime remains parked; no successful neural music pilot or musical quality acceptance here",
+      "artistic_quality_accepted": false,
+      "production_coverage": "not_established",
+      "route_order_is": "design starting point, not measured ranking"
+    },
+    {
+      "id": "spatial",
+      "label": "Space, distance and movement treatment",
+      "scope_examples": [
+        "moving sources",
+        "near/far perspectives",
+        "surround/binaural/mono fallbacks"
+      ],
+      "candidate_routes": [
+        "spatial_mix",
+        "edited",
+        "hybrid"
+      ],
+      "KB_questions": [
+        {
+          "id": "P-SP-01",
+          "question": "What speaker layout is actually available in this room?",
+          "locator": "kb04_prework_facts.txt F1 / ITU-R BS.775-4 (2022)",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SP-04",
+          "question": "Does this source need a position that follows the staging?",
+          "locator": "kb04 F4 / ITU-R BS.2051-3 (2022)",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SP-05",
+          "question": "Does dialogue survive the downmix?",
+          "locator": "kb04 F5 / BS.2051-3 section 6",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SP-08",
+          "question": "What happens when this is summed to mono?",
+          "locator": "kb04 F8 / BS.775-4 section 5",
+          "source_class": "fact",
+          "relay": true,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-SP-12",
+          "question": "What does this sound like in the worst room we might get?",
+          "locator": "kb04 results LIMITATIONS; brief extension fallback field",
+          "source_class": "designer_choice",
+          "relay": false,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        }
+      ],
+      "acceptance_topics": [
+        "actual speaker/headphone destination",
+        "localisation or movement continuity",
+        "dialogue/fold-down behaviour",
+        "venue rehearsal acceptance"
+      ],
+      "current_evidence": "Generation currently stereo only; scene/venue spatial treatment not implemented or verified",
+      "artistic_quality_accepted": false,
+      "production_coverage": "not_established",
+      "route_order_is": "design starting point, not measured ranking"
+    },
+    {
+      "id": "silence",
+      "label": "Silence and deliberate absence",
+      "scope_examples": [
+        "no asset at a moment",
+        "room sound allowed to remain",
+        "release or cut to silence"
+      ],
+      "candidate_routes": [
+        "no_asset",
+        "edited"
+      ],
+      "KB_questions": [
+        {
+          "id": "P-SY-14",
+          "question": "Is this a technical constraint or an artistic choice?",
+          "locator": "kb05 DC1 to DC7",
+          "source_class": "designer_choice",
+          "relay": false,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        },
+        {
+          "id": "P-AU-11",
+          "question": "What balance does the designer want between these elements?",
+          "locator": "kb03 CHOICES section; design hypothesis H1",
+          "source_class": "designer_choice",
+          "relay": false,
+          "use_limit": "Read from A candidate register; original source not independently re-read here. Question guides design, not an automatic artistic rule."
+        }
+      ],
+      "acceptance_topics": [
+        "absence is an intentional reviewed choice",
+        "correct cue release and residual tail",
+        "effect assessed with dialogue and staging"
+      ],
+      "current_evidence": "No neural rendering needed; silence stays a creative/playback decision",
+      "artistic_quality_accepted": false,
+      "production_coverage": "not_established",
+      "route_order_is": "design starting point, not measured ranking"
+    }
+  ],
+  "all_sound_requests_guaranteed": false,
+  "selection_rule": "Select a route for each required attribute; a source class alone never proves a provider can satisfy it. Exact requirements may need deterministic synthesis, editing or playback rather than model prompting.",
+  "request_contract": [
+    "reviewed parent framework/direction and matching hashes",
+    "explicit intent and audience effect separate from audible sound",
+    "source, material, action, perspective, space, spectrum, envelope, density and repetition",
+    "duration, event timing/count, dialogue priority, loop/tail needs",
+    "hard constraints vs soft preferences and the reviewer for each",
+    "permitted variation, alternate intentions and silence supplied by A/designer",
+    "asset format, spatial destination/fallback and rights basis"
+  ],
+  "failure_policy": "Return a specific coverage gap with proposed alternatives, additional information needed and tradeoffs. Do not replace an unsupported requirement silently or claim a generated WAV satisfies it.",
+  "resource_policy": "Current engine is installed; no new models, dependencies, fine-tuning or render batches authorized by this planning packet."
+}

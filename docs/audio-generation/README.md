@@ -1,6 +1,6 @@
 # Audio generation work map and developer coordination
 
-Version 1.4 · Updated 2026-12-02 · Evidence snapshot 2026-12-02 · Documentation and bounded research planning.
+Version 1.5 · Updated 2026-12-02 · Evidence snapshot 2026-12-02 · Documentation and bounded research planning.
 
 The programme destination is human-led, source-grounded theatrical sound design: script and direction → whole-play sonic framework → scene/beat design → concrete sound briefs → alternative audio takes → human audition and refinement → approved assets → rehearsal → dependable offline performance.
 
@@ -11,6 +11,9 @@ This packet supplements the existing Master Roadmap v0.1 and Wayfinder crosswalk
 - [Bounded work packets](work-packets.md): the next audio tasks and the research developer's repair handoff.
 - [Handoff and resources](handoff-and-resources.md): common brief fields, capability mapping, return receipts, public sources, and change rules.
 - [Runtime audit](B-GEN-01-runtime-report-v1.md): historical pre-download B-GEN-01 evidence; the current task board records the subsequent authorized download and partial render proof.
+- [Sound capabilities](sound-capability-catalog-v1.json): ten proposed sound families, KB questions, routes and unproven coverage.
+- [Candidate quality protocol](candidate-quality-protocol-v1.json): preserve intention, compare audible variants, record designer choices and rejection reasons.
+- [Model expansion decisions](model-expansion-decisions-v1.json): when another model or fine-tuning is justified.
 - [Task board](task-board.json): machine-readable snapshot with dependencies and acceptance requirements.
 
 The private Drive resource index identifies the actual local evidence, source maps, and developer threads. Private scripts, reports, derived prompts, production audio, credentials, and machine paths are excluded from this public packet.
@@ -48,6 +51,14 @@ The research developer has delivered A-CONTRACT-02: separate creative/technical 
 B has mapped the actual A contract fields and added an experimental synthetic-only handoff check with 12 passing tests. Three targeted reproductions found gaps beyond the upstream suite: a 1.1 brief is rejected by the legacy schema check; direction-parent hashes are not enforced on briefs; and human review is only advisory in the framework gate. Findings were queued to A for a versioned correction. B's proposed parent/idea links and review gates are not yet an agreed contract. No production input, new audio, model download or product implementation was used for this interface work.
 
 The generic engine proof is technically complete; overall audio R&D remains open. We have not exhausted models, compared artistic quality, or established complete sound-class coverage. Next: reconcile the interface, derive reviewed concrete scene briefs, then evaluate a small scoped take set and editing route. Procedural synthesis, recorded/Foley assets and hybrid layering remain alternatives; model comparisons should address measured gaps. Artistic audition is required later for sound selection. Private artistic text stays local. Both generic WAVs and the updated measured manifest were copied and hash-verified in the designated local review folder; no audio was uploaded by this documentation update. See the task board for the two technical results and exact next dependency.
+
+## Capability coverage and designer choice
+
+The target is a designer-led pool of useful sound candidates, grounded in reviewed dramatic intention and concrete acoustic briefs. A ten-family capability catalogue connects candidate KB questions to ambience, Foley, machines, impacts, organic sources, tonal textures, subjective transformations, music, spatial treatment and silence. This is a proposed engineering classification, not complete coverage or a validated textbook taxonomy. Relayed sources stay labelled and HOLD entries are excluded.
+
+For each approved brief, the proposed next quality packet fixes a small candidate set, normally two candidates and one scoped revision, before rendering. Candidate records preserve the same intent, show which audible properties differ, and keep source identity, artefacts, exclusions, timing, dialogue and scene-fit checks explicit. The designer may select, combine, revise, reject all or choose silence. No model score or file-existence check establishes artistic quality. This proposal grants no additional rendering scope.
+
+A model is added for a demonstrated unmet requirement with a suitable rights and resource plan. Fine-tuning remains a later option for a persistent, defined gap with suitable training/evaluation material. Exact controls, layering, Foley and spatial mixing can require other production routes. The catalogue promises explicit gap handling rather than universal sound generation.
 
 ## Bounded coordination rules
 

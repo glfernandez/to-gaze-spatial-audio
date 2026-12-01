@@ -1,0 +1,40 @@
+{
+  "schema": "theatre-sound-model-expansion/0.1-proposed",
+  "strategy": "Requirement-led capability coverage; not model count or promise of universal generation",
+  "current_runtime": "Stable Audio 3 Small SFX, two generic technical proofs only",
+  "existing_non_neural_route": "procedural baseline assets; Foley/recorded/editing/spatial routes need explicit assets/tools/workflows and evaluation",
+  "add_model_when": [
+    "A reviewed sound brief exposes a specific, reproducible shortfall in the current route",
+    "The shortfall persists after a bounded prompt/editing investigation or a required native capability is absent",
+    "Official candidate documentation supports the relevant capability; actual output still needs testing",
+    "Current use rights, platform/runtime, all dependencies and projected storage/memory are accounted for",
+    "An allowed resource scope exists before weights are acquired or tests run"
+  ],
+  "candidate_priority": [
+    "Evaluate current small SFX on actual effect/ambience requirements before selecting another SFX model",
+    "Use deterministic synthesis/editing for exact pitches, envelopes, timings and layers where appropriate",
+    "Treat music as a separate capability gap; prior Magenta failure is unresolved and ACE-Step remains a research candidate, not a quality result",
+    "Consider a larger/alternative SFX engine only for a demonstrated benefit and feasible hardware/resource plan"
+  ],
+  "fine_tuning": {
+    "immediate_step": false,
+    "consider_if": [
+      "persistent defined style/source gap",
+      "sufficient suitable training material with recorded usage rights",
+      "held-out examples and a baseline to measure improvement and regressions",
+      "training/inference resource plan and explicit bounded scope"
+    ],
+    "not_a_substitute_for": [
+      "concrete briefs",
+      "valid upstream creative reasoning",
+      "model capability matching",
+      "editing and sound-design decisions",
+      "designer quality review"
+    ]
+  },
+  "inventory_exhaustive": false,
+  "quality_ranking_available": false,
+  "free_open_source_note": "Open-source runtime code, downloadable/open weights, free evaluation and production-use rights are separate. Check selected revisions and intended use; no blanket commercial-use assurance.",
+  "current_resource_scope": "8GiB combined new disk, >=30GiB free, <=12GiB additional runtime target, one heavy model at a time. About7.77GiB already retained; extra models cannot be assumed to fit.",
+  "new_weight_acquisition_authorized_by_this_plan": false
+}

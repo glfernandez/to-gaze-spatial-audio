@@ -1,0 +1,82 @@
+{
+  "schema": "theatre-sound-quality-plan/0.1-proposed",
+  "stage": "planning_only",
+  "job_scope": "One reviewed brief at a time; default proposal is two candidates and one scoped revision, subject to a fixed job/resource scope before rendering",
+  "intent_preservation": [
+    "A/designer chooses the intended emotion and dramatic function",
+    "B converts approved audible properties into prompt, supported controls, edit instructions or explicit gaps",
+    "Keep the same intention across acoustic variants; a different creative intention must be an explicitly approved alternative",
+    "Seed variation alone is not a creative alternative or proof of quality"
+  ],
+  "candidate_record": [
+    "opaque candidate ID and parent brief/direction hashes",
+    "exact prompt/model/code revisions and controls",
+    "which audible property intentionally varies and why",
+    "construction route and separate layers/edit lineage",
+    "technical measurements, limitations and unresolved checks",
+    "audition decision, reasons and next revision"
+  ],
+  "hard_constraint_handling": {
+    "machine_checks": [
+      "valid reviewed/stable upstream references",
+      "required duration/format, finite audio and intended peak constraints",
+      "tail, seam, event placement and channel requirements where specified and measurable",
+      "resource envelope and actual file hashes"
+    ],
+    "human_checks": [
+      "audible source and action",
+      "unwanted voices/music or extra events",
+      "perspective/material credibility",
+      "dialogue intelligibility and dramatic fit"
+    ],
+    "unknown_result": "not_assessed or blocked, never inferred pass",
+    "thresholds": "Taken from the brief/destination and verified standards where applicable; no universal loudness, emotion, seam or recognition number is invented"
+  },
+  "audition_dimensions": [
+    "source/action fidelity",
+    "realism or intended stylisation",
+    "temporal behaviour and tail",
+    "texture/spectrum and space",
+    "artefacts and exclusions",
+    "relationship to dialogue/other layers",
+    "intended audience effect and scene fit"
+  ],
+  "dimension_decisions": [
+    "matches",
+    "partly_matches_needs_revision",
+    "fails",
+    "not_assessed"
+  ],
+  "comparison_policy": [
+    "Compare at a brief-appropriate audition balance; preserve source files and record any gain/edit applied to review copies",
+    "Show the meaningful differences and known compromises; designer may choose, combine, reject all, or choose silence",
+    "Do not hide hard failures behind an overall average score",
+    "Artist-approved and final cue/venue-approved remain separate states"
+  ],
+  "evidence_needed_for_high_quality_claim": "Actual audition against the reviewed brief plus the required technical checks; file existence, model reputation and automated scores alone are insufficient",
+  "next_bounded_packets": [
+    {
+      "id": "B-CAP-01",
+      "output": "this capability catalogue and quality/model-expansion plan",
+      "state": "proposed_evidence_ready"
+    },
+    {
+      "id": "B-CAP-02",
+      "output": "map the first reviewed scene briefs to required capabilities and expose gaps",
+      "dependency": "valid creative inputs and corrected interface",
+      "rendering": false
+    },
+    {
+      "id": "B-QUALITY-01",
+      "output": "small fixed candidate set and designer scorecard for one approved brief",
+      "dependency": "bounded render scope and designer acceptance criteria",
+      "state": "not_executed"
+    },
+    {
+      "id": "B-MODEL-GAP-01",
+      "output": "one alternative-route/model feasibility comparison for a demonstrated unmet requirement",
+      "dependency": "recorded gap and resource/right checks",
+      "state": "not_executed"
+    }
+  ]
+}
