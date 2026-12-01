@@ -1,6 +1,6 @@
 # Audio generation work map and developer coordination
 
-Version 1.5 · Updated 2026-12-02 · Evidence snapshot 2026-12-02 · Documentation and bounded research planning.
+Version 1.6 · Updated 2026-12-02 · Evidence snapshot 2026-12-02 · Documentation and bounded research planning.
 
 The programme destination is human-led, source-grounded theatrical sound design: script and direction → whole-play sonic framework → scene/beat design → concrete sound briefs → alternative audio takes → human audition and refinement → approved assets → rehearsal → dependable offline performance.
 
@@ -14,6 +14,7 @@ This packet supplements the existing Master Roadmap v0.1 and Wayfinder crosswalk
 - [Sound capabilities](sound-capability-catalog-v1.json): ten proposed sound families, KB questions, routes and unproven coverage.
 - [Candidate quality protocol](candidate-quality-protocol-v1.json): preserve intention, compare audible variants, record designer choices and rejection reasons.
 - [Model expansion decisions](model-expansion-decisions-v1.json): when another model or fine-tuning is justified.
+- [Integration check](B-LINK-01-integration-check-v1.md): contract 1.2, synthetic handoff and real-output readiness.
 - [Task board](task-board.json): machine-readable snapshot with dependencies and acceptance requirements.
 
 The private Drive resource index identifies the actual local evidence, source maps, and developer threads. Private scripts, reports, derived prompts, production audio, credentials, and machine paths are excluded from this public packet.
@@ -46,11 +47,13 @@ The door test originally stopped before model launch when a resource preflight f
 
 The runtime already uses Apple MLX/Metal, fp16 DiT/text, the required fp32 decoder, model release/cache clearing between stages, one short job per process, and CFG 1.0 to avoid a doubled conditional/unconditional batch. The largest conservative sum of host RSS high-water and MLX allocator stage peak was about 2.99 GiB; this may double-count shared memory and is not a complete physical-footprint trace. Both successful runs stayed at normal pressure in sampled supervision. Entire workspace plus new review copies used about 7.77 GiB against the 8 GiB cap; minimum free disk and the 12 GiB runtime target remained satisfied for these tests. No extra weights, encoder, adapters or dependencies were downloaded.
 
-The research developer has delivered A-CONTRACT-02: separate creative/technical direction, novelty classes, sound-type/feasibility records and tagged principle selection. B independently verified seven packet hashes and reran all 66 tests successfully. The latest owner update reports local script extraction underway; no accepted whole-play framework or scene brief is inferred from that progress. Original failed outputs remain invalid. A separate music pilot remains parked.
+The research developer has delivered contract 1.2 and a starter question bank. B independently reran 69 contract tests, 14 question-bank tests and 15 versioned B handoff tests: all passed. The synthetic handoff calls A's strict handoff gate and traces a reviewed fixture through a concrete provider job and not-rendered take receipt. It enforces hashes, direction/idea linkage and supported requirements. This is an interface dry run; it does not execute a renderer or approve a real scene.
 
-B has mapped the actual A contract fields and added an experimental synthetic-only handoff check with 12 passing tests. Three targeted reproductions found gaps beyond the upstream suite: a 1.1 brief is rejected by the legacy schema check; direction-parent hashes are not enforced on briefs; and human review is only advisory in the framework gate. Findings were queued to A for a versioned correction. B's proposed parent/idea links and review gates are not yet an agreed contract. No production input, new audio, model download or product implementation was used for this interface work.
+Local metadata-only checks of the actual analysis run found a structurally valid, self-hash-consistent framework awaiting review; eight direction records, none structurally valid; and no scene-brief records in the inspected run. The question-bank proof answered all twelve selected questions in each of two scenes. One record passed; the other failed on three page references outside its scene. Answers marked stated are model reports, not independent factual or artistic verification. The bank contains 33 questions: 29 usable candidates and four HOLDs. It remains a starter requiring designer review; beat-level anchoring remains a separate gap.
 
-The generic engine proof is technically complete; overall audio R&D remains open. We have not exhausted models, compared artistic quality, or established complete sound-class coverage. Next: reconcile the interface, derive reviewed concrete scene briefs, then evaluate a small scoped take set and editing route. Procedural synthesis, recorded/Foley assets and hybrid layering remain alternatives; model comparisons should address measured gaps. Artistic audition is required later for sound selection. Private artistic text stays local. Both generic WAVs and the updated measured manifest were copied and hash-verified in the designated local review folder; no audio was uploaded by this documentation update. See the task board for the two technical results and exact next dependency.
+The three earlier interface defects have been addressed in contract 1.2. Real scene generation remains blocked by upstream content, acceptance and missing briefs. B sent the concrete test results and next dependencies to A. Original failed outputs remain invalid; the separate music pilot remains parked. No private artistic text, new audio, downloads or product implementation were used for this integration check.
+
+The generic engine proof is technically complete; overall audio R&D remains open. We have not exhausted models, compared artistic quality, or established complete sound-class coverage. Next: review the question bank, repair failed anchors, add beat anchors, derive valid reviewed directions and concrete scene briefs, then map one selected brief and evaluate a small scoped take set and editing route. Procedural synthesis, recorded/Foley assets and hybrid layering remain alternatives; model comparisons should address measured gaps. Artistic audition is required later for sound selection. Private artistic text stays local. Both generic WAVs and the updated measured manifest were copied and hash-verified in the designated local review folder; no audio was uploaded by this documentation update. See the task board for the two technical results and exact next dependency.
 
 ## Capability coverage and designer choice
 
@@ -72,6 +75,6 @@ A model is added for a demonstrated unmet requirement with a suitable rights and
 8. Model quality remains an empirical question. Render metadata and waveform metrics do not establish artistic suitability; same-seed output need not be bit-identical across devices.
 9. Generation and live playback remain process-independent. The offline runtime consumes approved assets only.
 
-The master work sequence, owner boundaries and acceptance criteria are ready. Detailed implementation contracts still need deriving and testing: A's source/evidence and brief validator; B's provider mapping and offline generation receipt; then their shared integration contract. No working end-to-end pipeline is claimed. Product implementation remains behind G0.
+The master work sequence, owner boundaries and acceptance criteria are ready. The contract and provider mapping now have prototype test evidence. Real source-grounded scene records, beat records, acceptance and the bounded scene take loop still need completion. No working end-to-end pipeline is claimed. Product implementation remains behind G0.
 
 This update records the explicitly authorized three-file download and two successful offline generic tests; the earlier pressure stop remains in history. No product implementation, installation, production scene generation or live-show change was performed.

@@ -25,11 +25,11 @@ Use with [the work map](README.md) and [handoff contract](handoff-and-resources.
 
 **Deliver:** one compatibility/resource report listing actual model and code revisions/hashes, required inference components including shared text encoder/tokenizer, which are present, conversion feasibility, missing dependencies, total allocated disk, free disk, expected memory and exact next action. Review code/dependencies; no blind installer or unreviewed remote code. Do not treat a training DiT converter as a complete inference conversion solution.
 
-**Acceptance:** every required file is accounted for; the full bundle and retained resources fit the envelope or the report states the measured shortfall; an offline/no-fetch loading approach is specified. **Stop:** report the feasible route or exact blocker and smallest fix. Latest pilot instruction permits no new model downloads or music retry. Do not silently expand scope to remove the blocker.
+**Acceptance:** every required file is accounted for; the full bundle and retained resources fit the envelope or the report states the measured shortfall; an offline/no-fetch loading approach is specified. **Stop:** report the feasible route or exact blocker and smallest fix. The authorized three-file exception is complete; no further model downloads or music retry are authorized. Do not silently expand scope to remove the blocker.
 
 ## B-GEN-02 — brief-to-provider capability mapping
 
-**Owner:** B; A reviews preserved intent. **Roadmap:** R4 / T23; T26–T27. **State:** planned; follows B-GEN-01 report and A's proposed schema.
+**Owner:** B; A reviews preserved intent. **Roadmap:** R4 / T23; T26–T27. **State:** synthetic evidence ready against contract1.2; 15 B tests pass. Real brief mapping awaits a valid reviewed scene chain.
 
 **Deliver:** a mapping from the agreed brief fields to the actual provider prompt/parameters, editing instructions, or unsupported requirements. Document supported duration, conditioning, seed and sampling controls from the inspected runtime; distinguish negative-conditioning support from prose exclusions. Music-specific fields remain a separate route. Use field-level mapping or a neutral fixture, not invented production cues.
 
@@ -37,7 +37,7 @@ Use with [the work map](README.md) and [handoff contract](handoff-and-resources.
 
 ## B-GEN-03 — bounded generic engine proof
 
-**Owner:** B. **Roadmap:** R4 / T22. **State:** blocked by compatible runtime and resource conditions.
+**Owner:** B. **Roadmap:** R4 / T22. **State:** two generic WAVs technically verified; listening and artistic acceptance pending.
 
 **Scope:** reuse the previously authorized two non-production tests: an 8–10-second natural enclosed-room ambience without voices/music, and one dry short ordinary door/object effect. No private script context. No new model downloads.
 

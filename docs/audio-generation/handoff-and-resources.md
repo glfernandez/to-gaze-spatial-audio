@@ -1,6 +1,6 @@
 # Shared handoff and resource guide v1
 
-This is an interface specification. The research developer owns the implemented upstream validator; this document does not claim that validator exists or passes.
+Current prototype evidence: A owns contract1.2 and its strict handoff gate; 69 contract tests pass. B's versioned synthetic handoff passes 15 tests. Real scene readiness is recorded in B-LINK-01; no accepted real brief chain is claimed.
 
 ## Creative brief → provider job → take receipt
 
@@ -35,7 +35,7 @@ Designer chooses between alternatives and records the reason. A revises interpre
 | Corrected KB01–05 candidate research | Principles and questions for design | Candidate evidence; applicability and incomplete locators require explicit limits |
 | Existing synthetic cuebook | Structural example for shared records | Not a real-production scene plan; unvalidated measurement claims must not be inherited |
 | Procedural generator scripts/WAVs | Deterministic baseline and controllable simple effects | Audio exists; artistic suitability remains review-dependent |
-| Stable Audio 3 Small SFX | Prioritized generated effects/ambience candidate | Checkpoint downloaded; official MLX inference components incomplete; no successful render claimed |
+| Stable Audio 3 Small SFX | Prioritized generated effects/ambience candidate | Three explicitly authorized pinned MLX files verified; two generic offline WAVs technically measured; artistic assessment pending |
 | Magenta RealTime 2 Small | Music/textural candidate | Prior runtime failure; retained and parked |
 | ACE-Step 1.5 | Possible music alternative | Researched; no local successful pilot claimed |
 | AudioGen / MusicGen | Alternative effects/music | Noncommercial weight restrictions; HOLD for the intended production route |
@@ -53,6 +53,6 @@ These are discovery references, not verified compatible revisions, completed dow
 
 ## Limits and private resources
 
-The existing pilot envelope remains 8 GiB total new disk including retained resources/dependencies, at least 30 GiB free disk, a target of no more than 12 GiB additional runtime memory, and one heavy model at a time. The latest pilot instruction prohibits new model downloads and music retries. This documentation does not change those limits.
+The existing pilot envelope remains 8 GiB total new disk including retained resources/dependencies, at least 30 GiB free disk, a target of no more than 12 GiB additional runtime memory, and one heavy model at a time. The explicit three-file MLX download exception is complete. Further model downloads and music retries remain outside the current scope. This documentation does not change those limits.
 
 Actual machine paths, source hashes, private project folders, thread links, failed-report metadata and a practical developer entry checklist are recorded only in the private Drive resource index. Private scripts and derived reports/briefs/prompts remain local under the established route. No credentials or production audio belong in the public repository.

@@ -1,9 +1,9 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "as_of": "2026-12-02",
   "project_id": "MEDIA-THEATRE-SOUND-MANAGEMENT",
   "packet_status": "published_planning_baseline",
-  "other_developer_adoption": "observed_A_CONTRACT_02_delivery",
+  "other_developer_adoption": "observed_contract_1_2_and_A_QBANK_01_delivery",
   "integration_owner": "pending_nomination",
   "automatic_dispatch": false,
   "maximum_active_packets_per_owner": 1,
@@ -29,7 +29,7 @@
       "stop": "repair_package_review",
       "dispatch": "started",
       "owner_adoption_or_delivery_confirmed": true,
-      "verification_note": "Successor A-CONTRACT-02 seven artifact hashes and 66 tests independently verified; inherited A-REPAIR-01 not fully re-audited here"
+      "verification_note": "Current contract1.2 suite:69 pass; question-bank suite:14 pass. No artistic acceptance inferred."
     },
     {
       "id": "B-GEN-01",
@@ -75,13 +75,15 @@
         "provider_capability_and_field_mapping"
       ],
       "stop": "A_B_interface_reconciliation_and_review",
-      "preparation": "Actual direction/sound_type/feasibility fields mapped; 12 synthetic tests passed; no renderer or production-input path",
-      "outcome": "advisory_mapping_and_synthetic_handoff_checked_pending_interface_review",
-      "blocking_findings": [
-        "brief_schema_1_1_rejected",
-        "brief_direction_parent_not_checked",
-        "human_review_not_required_by_framework_gate"
-      ]
+      "preparation": "Pinned contract1.2 strict handoff gate; 15 B synthetic tests pass; no renderer or production-input path",
+      "outcome": "synthetic_job_and_not_rendered_receipt_ready_real_scene_brief_missing",
+      "blocking_findings": [],
+      "resolved_findings": [
+        "brief_schema_compatibility",
+        "direction_hash_and_idea_linkage",
+        "strict_human_acceptance_gate"
+      ],
+      "next_dependency": "reviewed_valid_whole_play_direction_and_scene_brief_chain"
     },
     {
       "id": "B-GEN-03",
@@ -117,7 +119,7 @@
       },
       "remaining_test": null,
       "blocker": null,
-      "smallest_next_step": "No further generic rendering; finish agreed brief mapping and await reviewed creative briefs. Listening deferred to later artistic assessment.",
+      "smallest_next_step": "No additional generic render needed; await one valid reviewed scene brief for provider mapping and bounded candidate scope.",
       "prior_blocker": "Prior elevated OS memory pressure resolved before the door test; original stop preserved in history",
       "completed_tests": [
         {
@@ -227,6 +229,25 @@
         "per_brief_capability_route_and_gap_assessment"
       ],
       "stop": "bounded_candidate_job_scope"
+    },
+    {
+      "id": "B-LINK-01",
+      "owner": "B",
+      "roadmap": [
+        "R4",
+        "T23",
+        "T26",
+        "T27"
+      ],
+      "state": "evidence_ready",
+      "deliverables": [
+        "versioned_synthetic_handoff",
+        "local_metadata_only_readiness_check",
+        "integration_receipt"
+      ],
+      "outcome": "98 tests pass across three suites; synthetic provider job prepared; real scene generation blocked upstream",
+      "stop": "reviewed_concrete_scene_brief",
+      "evidence": "B-LINK-01-integration-check-v1.md"
     }
   ],
   "external_dependencies": [
@@ -257,7 +278,7 @@
     "blocked",
     "stale"
   ],
-  "other_developer_dispatch": "Research active; integration findings queued after current local analysis",
+  "other_developer_dispatch": "B-LINK-01 findings delivered to A for metadata-only coordination",
   "authorized_exceptions": [
     {
       "scope": "Exactly three pinned MLX files, 1704727702 bytes",
@@ -278,5 +299,17 @@
     "coverage_proven": false,
     "high_quality_proven": false,
     "new_render_or_model_scope_granted": false
+  },
+  "real_output_readiness": {
+    "checked_run_only": true,
+    "framework_structurally_valid": true,
+    "framework_review_accepted": false,
+    "direction_records": 8,
+    "direction_records_structurally_valid": 0,
+    "scene_briefs": 0,
+    "question_proof_records": 2,
+    "question_proofs_valid": 1,
+    "question_page_errors": 3,
+    "real_scene_job_ready": false
   }
 }
