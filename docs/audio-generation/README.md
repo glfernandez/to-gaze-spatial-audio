@@ -1,6 +1,6 @@
 # Audio generation work map and developer coordination
 
-Version 1.0 · Published 2026-12-02 · Evidence snapshot 2026-12-01 · Documentation and bounded research planning.
+Version 1.1 · Updated 2026-12-02 · Evidence snapshot 2026-12-02 · Documentation and bounded research planning.
 
 The programme destination is human-led, source-grounded theatrical sound design: script and direction → whole-play sonic framework → scene/beat design → concrete sound briefs → alternative audio takes → human audition and refinement → approved assets → rehearsal → dependable offline performance.
 
@@ -10,6 +10,7 @@ This packet supplements the existing Master Roadmap v0.1 and Wayfinder crosswalk
 
 - [Bounded work packets](work-packets.md): the next audio tasks and the research developer's repair handoff.
 - [Handoff and resources](handoff-and-resources.md): common brief fields, capability mapping, return receipts, public sources, and change rules.
+- [Runtime audit](B-GEN-01-runtime-report-v1.md): measured B-GEN-01 result, exact blocker and smallest fix.
 - [Task board](task-board.json): machine-readable snapshot with dependencies and acceptance requirements.
 
 The private Drive resource index identifies the actual local evidence, source maps, and developer threads. Private scripts, reports, derived prompts, production audio, credentials, and machine paths are excluded from this public packet.
@@ -38,7 +39,7 @@ Keep the two specialties. Use one nominated integrator to reconcile their receip
 
 Existing generic rain, tick and chime prototypes were produced procedurally. The selected small SFX checkpoint is present locally, but its official Apple Silicon runtime components are incomplete; no successful neural SFX render is claimed. A separate music pilot failed and is parked. Whole-play reconciliation failed, and the dependent scene draft is invalid. The research developer's four repair artifacts remain outstanding in the latest visible report.
 
-The immediate parallel frontier is A-REPAIR-01 and B-GEN-01. The next shared checkpoint is a reviewed repair package and a verified generation feasibility plan. After staged local repair and artistic review, develop the first scene's concrete briefs, then produce and audition a small take set. Preserve all prior evidence and failed artifacts.
+B-GEN-01 now has a recorded audit: cached source weights match official hashes; three required MLX files are absent. Their nominal 1.59 GiB would bring retained storage to roughly 7.75 GiB before overhead, but new model downloads remain prohibited and inference memory is unverified. A-REPAIR-01 remains outstanding in the latest visible owner report. The immediate frontier is A's repair bundle and resolving B's runtime dependency. The next shared checkpoint is a reviewed repair package and a verified generation feasibility plan. After staged local repair and artistic review, develop the first scene's concrete briefs, then produce and audition a small take set. Preserve all prior evidence and failed artifacts.
 
 ## Bounded coordination rules
 
@@ -52,4 +53,6 @@ The immediate parallel frontier is A-REPAIR-01 and B-GEN-01. The next shared che
 8. Model quality remains an empirical question. Render metadata and waveform metrics do not establish artistic suitability; same-seed output need not be bit-identical across devices.
 9. Generation and live playback remain process-independent. The offline runtime consumes approved assets only.
 
-Documentation publication is the only execution covered by this packet creation. No new model run, download, installation, live-show change or product implementation is performed.
+The master work sequence, owner boundaries and acceptance criteria are ready. Detailed implementation contracts still need deriving and testing: A's source/evidence and brief validator; B's provider mapping and offline generation receipt; then their shared integration contract. No working end-to-end pipeline is claimed. Product implementation remains behind G0.
+
+This update records documentation and a bounded metadata/code/resource audit. No new model run, model download, installation, live-show change or product implementation was performed.
