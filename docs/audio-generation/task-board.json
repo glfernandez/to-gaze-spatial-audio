@@ -1,9 +1,9 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "as_of": "2026-12-02",
   "project_id": "MEDIA-THEATRE-SOUND-MANAGEMENT",
   "packet_status": "published_planning_baseline",
-  "other_developer_adoption": "observed_contract_1_2_and_A_QBANK_01_delivery",
+  "other_developer_adoption": "observed_A_AUDIT_01_and_A_AUDIT_02_delivery",
   "integration_owner": "pending_nomination",
   "automatic_dispatch": false,
   "maximum_active_packets_per_owner": 1,
@@ -48,14 +48,15 @@
       "stop": "feasible_route_or_exact_blocker",
       "outcome": "runtime_proved_for_two_bounded_text_to_audio_jobs",
       "evidence": "B-GEN-01-runtime-report-v1.md",
-      "checks": [
+      "next_dependency": "artistic_scope_and_agreed_brief_contract_for_later_scene_generation",
+      "historical_checks": [
         "source_weights_official_hash_match",
         "required_runtime_files_absent",
         "installed_dependency_versions_checked",
         "conservative_disk_accounting",
         "no_inference_or_download"
       ],
-      "next_dependency": "artistic_scope_and_agreed_brief_contract_for_later_scene_generation"
+      "current_evidence": "Six Stable source/runtime files and six pinned critical code files verified in B-AUDIT-01; no new inference"
     },
     {
       "id": "B-GEN-02",
@@ -76,8 +77,12 @@
       ],
       "stop": "A_B_interface_reconciliation_and_review",
       "preparation": "Pinned contract1.2 strict handoff gate; 15 B synthetic tests pass; no renderer or production-input path",
-      "outcome": "synthetic_job_and_not_rendered_receipt_ready_real_scene_brief_missing",
-      "blocking_findings": [],
+      "outcome": "synthetic_mapping_passes_but_additive_lineage_and_real_dispatch_not_integrated",
+      "blocking_findings": [
+        "lineage_not_required_by_B",
+        "additive_parent_fields_rejected",
+        "real_input_and_backend_dispatch_missing"
+      ],
       "resolved_findings": [
         "brief_schema_compatibility",
         "direction_hash_and_idea_linkage",
@@ -172,7 +177,8 @@
       "deliverables": [
         "one_selected_briefs_take_set_and_receipt"
       ],
-      "stop": "designer_scene_context_review"
+      "stop": "designer_scene_context_review",
+      "blocker": "Proposed real chain, rights_unknown, lineage integration gaps and procedural scene recipe absent"
     },
     {
       "id": "B-GEN-05",
@@ -219,7 +225,7 @@
         "T23",
         "T26"
       ],
-      "state": "planned",
+      "state": "draft",
       "depends_on": [
         "reviewed_whole_play_framework",
         "valid_first_scene_briefs",
@@ -228,7 +234,8 @@
       "deliverables": [
         "per_brief_capability_route_and_gap_assessment"
       ],
-      "stop": "bounded_candidate_job_scope"
+      "stop": "bounded_candidate_job_scope",
+      "evidence": "One real proposed brief route assessed as procedural; no executable job or accepted candidate scope"
     },
     {
       "id": "B-LINK-01",
@@ -248,6 +255,20 @@
       "outcome": "98 tests pass across three suites; synthetic provider job prepared; real scene generation blocked upstream",
       "stop": "reviewed_concrete_scene_brief",
       "evidence": "B-LINK-01-integration-check-v1.md"
+    },
+    {
+      "id": "B-AUDIT-01",
+      "owner": "B",
+      "roadmap": [
+        "R4",
+        "T23",
+        "T26",
+        "T27"
+      ],
+      "state": "evidence_ready",
+      "outcome": "Read-only audit and engineer handoff complete; integration and artistic acceptance open",
+      "evidence": "audio-generation-audit-2026-12-02.md",
+      "gaps": "audio-generation-engineer-work-order-2026-12-02.json"
     }
   ],
   "external_dependencies": [
@@ -278,7 +299,7 @@
     "blocked",
     "stale"
   ],
-  "other_developer_dispatch": "B-LINK-01 findings delivered to A for metadata-only coordination",
+  "other_developer_dispatch": "Audit packets exchanged; implementation findings recorded without changing code",
   "authorized_exceptions": [
     {
       "scope": "Exactly three pinned MLX files, 1704727702 bytes",
@@ -301,15 +322,36 @@
     "new_render_or_model_scope_granted": false
   },
   "real_output_readiness": {
-    "checked_run_only": true,
+    "checked_scene_only": true,
     "framework_structurally_valid": true,
     "framework_review_accepted": false,
-    "direction_records": 8,
-    "direction_records_structurally_valid": 0,
-    "scene_briefs": 0,
-    "question_proof_records": 2,
-    "question_proofs_valid": 1,
-    "question_page_errors": 3,
-    "real_scene_job_ready": false
+    "direction_v3_structurally_valid": true,
+    "saved_proposed_scene_briefs": 1,
+    "brief_remaining_structural_codes": [
+      "rights_unknown"
+    ],
+    "direction_review_accepted": false,
+    "brief_review_accepted": false,
+    "current_cue_route": "procedural",
+    "real_executable_render_job_exists": false,
+    "actual_scene_audio_count": 0,
+    "lineage_integrated_with_B": false,
+    "complete_scene_pack_exists": false
+  },
+  "current_audio_audit": {
+    "file": "audio-generation-audit-2026-12-02.md",
+    "current_test_suites": 7,
+    "current_test_invocations": 146,
+    "current_tests_pass": true,
+    "historical_B_v1_test_errors": 12,
+    "verified_Stable_source_and_runtime_files": 6,
+    "verified_pinned_critical_code_files": 6,
+    "WAV_files": 10,
+    "verified_WAV_review_copies": 7,
+    "new_inference": false,
+    "artistic_quality_accepted": false,
+    "open_findings": 15,
+    "sampled_OS_pressure_level": 2,
+    "render_preflight_ready": false
   }
 }
