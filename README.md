@@ -221,3 +221,8 @@ All referenced audio files in `Rehearsal_Soundboard.html` are confirmed present 
 * **Production:** *To Gaze: Saint Clare of Assisi*
 * **Sound Design & Engineering:** Gemini Advanced Agentic Coding Pair-Programming System
 * **Lead Producer / Technical Director:** Gary Fernandez
+
+
+## Audio generation research and coordination
+
+The [audio generation work map](docs/audio-generation/README.md) records the research/design and audio-generation responsibilities, bounded task packets, handoff contract, resources and current limitations. This is documentation and research planning; it does not claim phase acceptance or authorize product implementation.

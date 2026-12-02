@@ -1,0 +1,182 @@
+{
+  "packet": "B-AUDIT-01",
+  "date": "2026-12-02",
+  "state": "audit_complete_integration_open",
+  "gaps": [
+    {
+      "id": "G01",
+      "priority": "high",
+      "owner": "Engineer + A + B",
+      "problem": "Lineage is optional on the current B path and missing from the actual inner scene documents. Provenance exists only in the outer proposed-brief record.",
+      "remedy": "Choose one canonical envelope; wire beat/answer/bank lineage and field provenance into every accepted path.",
+      "acceptance": "Real migrated S1 records reach the combined gate with no missing_lineage or missing_provenance; removing or changing an input blocks.",
+      "depends_on": [],
+      "state": "open"
+    },
+    {
+      "id": "G02",
+      "priority": "high",
+      "owner": "Engineer + A + B",
+      "problem": "Two hashing regimes conflict; changing review metadata preserves the additive content hash but invalidates the legacy parent seal. Framework review is not bound to a subject hash.",
+      "remedy": "Define content hash, file hash and decision hash separately; bind all three reviews; migrate parent references once.",
+      "acceptance": "Synthetic approved full chain passes; content changes stale descendants; review metadata behaviour matches documented policy; unbound framework review blocks.",
+      "depends_on": [],
+      "state": "open"
+    },
+    {
+      "id": "G03",
+      "priority": "medium",
+      "owner": "B + Engineer",
+      "problem": "Exact dictionary equality rejects an additive parent_direction.content_sha256 field that the upstream contract accepts.",
+      "remedy": "Validate required named fields and defined extension rules instead of whole-dict equality.",
+      "acceptance": "Both valid current and additive links pass; changed id/version/hash and unknown incompatible schemas block.",
+      "depends_on": [
+        "G02"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "G04",
+      "priority": "high",
+      "owner": "Engineer + B",
+      "problem": "B mapping accepts synthetic fixtures only and returns no executable command. Neural launcher accepts only two hardcoded generic jobs.",
+      "remedy": "Build an R&D adapter for real accepted briefs and explicit route dispatch, preserving unsupported requirements and edit instructions.",
+      "acceptance": "One accepted real brief reaches the selected backend; proposed/failed/stale/unlicensed inputs stop before a process starts.",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G03"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "G05",
+      "priority": "high",
+      "owner": "B",
+      "problem": "First real cue is deliberately procedural. Existing generic generators do not implement this brief, its declared stems, spectrum, loop treatment or delivery format.",
+      "remedy": "Build a versioned procedural recipe with oscillator/filter/envelope/gain/seed controls and the proposed format, using approved or explicitly proposed control values.",
+      "acceptance": "Deterministic rerun, measured spectrum, repeated-loop seam checks, declared crossfade, stems and WAV format; designer audition still decides suitability.",
+      "depends_on": [
+        "G04"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "G06",
+      "priority": "high",
+      "owner": "Founder or designer + producer; Engineer records",
+      "problem": "Framework, direction and brief remain proposed; rights_unknown is the saved brief validation failure. No operation-specific rights basis is recorded.",
+      "remedy": "Provide concrete review and rights intake bound to immutable content; retain code/model/input/output rights separately.",
+      "acceptance": "Actual decisions and rights evidence recorded against exact versions; no process invents an approved or original status.",
+      "depends_on": [],
+      "state": "open"
+    },
+    {
+      "id": "G07",
+      "priority": "high",
+      "owner": "B + designer",
+      "problem": "No recorded audition or artistic acceptance for any audited neural take; quality, scene fit and sound-family coverage remain unproven.",
+      "remedy": "Fix a small candidate scope per accepted brief; audition source identity, exclusions, artefacts, dramatic fit, dialogue and alternatives.",
+      "acceptance": "Designer records select/combine/revise/reject/silence with reasons and source versions; file metrics never substitute for judgement.",
+      "depends_on": [
+        "G04",
+        "G05",
+        "G06"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "G08",
+      "priority": "medium",
+      "owner": "B",
+      "problem": "Prompt mapping is a narrow exact-string allowlist; token-length gate is absent. Official text encoder truncates at 256 tokens. Prose exclusions are not negative conditioning.",
+      "remedy": "Define typed capability requirements; check tokenizer length, supported guidance/negative conditioning and unsupported fields before execution.",
+      "acceptance": "Overlength or unmapped requirement blocks or requests an explicit revision; no silent truncation or invented control.",
+      "depends_on": [],
+      "state": "open"
+    },
+    {
+      "id": "G09",
+      "priority": "high",
+      "owner": "B + Engineer",
+      "problem": "Resource supervisor counts workspace plus Stable review folder only; later Scene 1 and flat procedural review copies lie outside that sum. Current OS pressure is level2.",
+      "remedy": "Use a declared resource ledger for all new outputs/copies, reserve writes, keep a single heavy model and explicit guard checks.",
+      "acceptance": "Preflight blocks at non-normal pressure and cap/floor limits; all new copies counted; no assert-only production gate. Normal pressure required before any next model run.",
+      "depends_on": [],
+      "state": "open"
+    },
+    {
+      "id": "G10",
+      "priority": "medium",
+      "owner": "B + Engineer",
+      "problem": "Packaging scripts handle one fixed proof sequence and mutate current manifests; no reusable multi-cue candidate pack, edit/stem lineage or listening decision manifest exists.",
+      "remedy": "Implement deterministic pack assembly with versioned jobs/takes/edits, hashes and safe partial-failure handling.",
+      "acceptance": "Pack reproduces file inventory, correct parent hashes, no stale or unapproved take promotion, and readable listening guide.",
+      "depends_on": [
+        "G04",
+        "G07"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "G11",
+      "priority": "medium",
+      "owner": "Engineer + A + B",
+      "problem": "Current test suites pass but miss the five reproduced seams. Historical Bv1 tests now error under default discovery; some A fixtures leak file handles.",
+      "remedy": "Select supported suites explicitly; retain historical evidence separately; add accepted-path and adverse integration regressions; close test file handles.",
+      "acceptance": "Explicit current test command passes; all five seam probes covered; historical incompatible tests do not contaminate current discovery.",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G03"
+      ],
+      "state": "open"
+    },
+    {
+      "id": "G12",
+      "priority": "medium",
+      "owner": "Engineer + A + B",
+      "problem": "Active code lives in scratch with absolute machine paths. The public draft PR contains documentation, not an installable pipeline. Summaries describe old blockers and missing earlier artifacts.",
+      "remedy": "Choose a canonical R&D repository/index and dependency lock; port selected code, make configuration explicit, preserve immutable old receipts.",
+      "acceptance": "Fresh configured checkout can run dry checks without inference; one current index resolves code, contracts, evidence and superseded snapshots.",
+      "depends_on": [],
+      "state": "open"
+    },
+    {
+      "id": "G13",
+      "priority": "high",
+      "owner": "A + designer",
+      "problem": "Research uses one script, capped note text, a thin framework and page-level beats. Model stated flags/page-range checks do not prove claim correctness or artistic usefulness.",
+      "remedy": "Repair long-scene coverage, define action/beat granularity and source-claim checks; evaluate projections and provisional question bank with a designer.",
+      "acceptance": "Trace sampled claims to source spans; expose missing context; meaningful beat coverage and direction review precede scaling past S1.",
+      "depends_on": [],
+      "state": "open"
+    },
+    {
+      "id": "G14",
+      "priority": "medium",
+      "owner": "B + producer",
+      "problem": "Early candidate survey mixes model families and historical licence/runtime claims. Retained Magenta has no successful WAV or newly verified official hash comparison. No exhaustive model/quality comparison exists.",
+      "remedy": "Treat survey as discovery only; maintain separate code, weights and output-use evidence and add models only for demonstrated accepted-brief gaps.",
+      "acceptance": "Any expanded model packet names exact operation, rights, resource budget and comparison criteria. Retained resources stay parked during this audit.",
+      "depends_on": [],
+      "state": "open"
+    },
+    {
+      "id": "G15",
+      "priority": "medium",
+      "owner": "Engineer + A + B",
+      "problem": "There is no single orchestrator, review recorder, full scene loop, rehearsal handoff or reliable live-playback integration. R4 and later development gates remain open.",
+      "remedy": "Start with one resumable R&D dry-run stage manifest, then close one scene loop; plan deployment and playback separately under the master roadmap.",
+      "acceptance": "Orchestrator stops on first invalid parent, preserves partial history, restarts safely and records exact stage inputs/outputs; production implementation still follows G0.",
+      "depends_on": [
+        "G01",
+        "G02",
+        "G04",
+        "G06",
+        "G12"
+      ],
+      "state": "open"
+    }
+  ]
+}
